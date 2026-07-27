@@ -16,7 +16,7 @@
     "@types/cookie": "^0.6.0",
     "alova": "^3.3.4",
     "cookie": "^1.0.2",
-    "next": "15.4.6",
+    "next": "15.5.21",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-hook-form": "^7.62.0"
